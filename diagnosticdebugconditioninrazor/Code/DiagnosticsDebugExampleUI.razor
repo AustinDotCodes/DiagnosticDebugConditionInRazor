@@ -1,0 +1,19 @@
+@using Sandbox;
+@using Sandbox.UI;
+@using DiagnosticsDebug;
+@inherits PanelComponent
+@namespace Sandbox
+
+<root>
+	<div class="title">test</div>
+</root>
+
+@code
+{
+	protected override void OnStart()
+	{
+		Logging.Test();
+		Logging.Test2();
+	}
+	protected override int BuildHash() => System.HashCode.Combine( Time.Now );
+}
